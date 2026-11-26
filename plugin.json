@@ -1,0 +1,18 @@
+{
+  "name": "senta",
+  "displayName": "Senta ХАБЭА",
+  "version": "1.1.0",
+  "description": "Connect Antigravity to Senta (ХАБЭА / HSE) via remote MCP for Mongolian HSE & training standards (MNS 4969:2000, MNS 5140:2026) — even without an organization — plus work permits, safety observations, inspections, instructions, and safe non-signing drafts.",
+  "author": {
+    "name": "CIA Solution LLC",
+    "url": "https://senta.mn"
+  },
+  "homepage": "https://senta.mn",
+  "repository": "https://github.com/cia-mn/senta-antigravity-plugin",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Миний идэвхтэй байгууллагууд болон нээлттэй ажлын зөвшөөрлүүдийг харуул",
+    "MNS 4969:2000 болон MNS 5140:2026 стандартаар өндөрт ажиллах сургалтын хөтөлбөр бэлд",
+    "Сүүлийн 7 хоногийн аюулгүй байдлын ажиглалтуудын статистикийг нэгтгэж өг"
+  ]
+}

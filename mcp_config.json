@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "senta": {
+      "url": "https://control.senta.mn/mcp"
+    }
+  }
+}
