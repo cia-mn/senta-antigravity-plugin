@@ -1,5 +1,7 @@
 # Senta ХАБЭА Plugin for Antigravity
 
+[![M8ven Score](https://m8ven.ai/badge/mcp/cia-mn-senta-antigravity-plugin-zpkxdn)](https://m8ven.ai/mcp/cia-mn-senta-antigravity-plugin-zpkxdn?s=readme)
+
 Official **Antigravity** plugin connecting your agent to **Senta (ХАБЭА / HSE)** via Senta's unified remote MCP gateway (`https://control.senta.mn/mcp`).
 
 Works for **both** organization members (permits, observations, inspections, instructions, safe drafts) and **standalone users without an organization** (Mongolian HSE laws, `MNS 4969:2000` training standard, `ХАБЭА-н сургалтын журам`, `MNS 5140:2026` official document formatting standard, and HSE document templates).
